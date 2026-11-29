@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Visual Studio Projects\\Med2Monitor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B53BF817-23C8-4EA0-94FE-65435B6B9898}|Med2Monitor.csproj|F:\\Visual Studio Projects\\Med2Monitor\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53BF817-23C8-4EA0-94FE-65435B6B9898}|Med2Monitor.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53BF817-23C8-4EA0-94FE-65435B6B9898}|Med2Monitor.csproj|f:\\visual studio projects\\med2monitor\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B53BF817-23C8-4EA0-94FE-65435B6B9898}|Med2Monitor.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Med2Monitor||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53BF817-23C8-4EA0-94FE-65435B6B9898}|Med2Monitor.csproj|F:\\Visual Studio Projects\\Med2Monitor\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53BF817-23C8-4EA0-94FE-65435B6B9898}|Med2Monitor.csproj|solutionrelative:mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B53BF817-23C8-4EA0-94FE-65435B6B9898}|Med2Monitor.csproj|F:\\Visual Studio Projects\\Med2Monitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B53BF817-23C8-4EA0-94FE-65435B6B9898}|Med2Monitor.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "F:\\Visual Studio Projects\\Med2Monitor\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MainForm.Designer.cs",
+              "ToolTip": "F:\\Visual Studio Projects\\Med2Monitor\\MainForm.Designer.cs",
+              "RelativeToolTip": "MainForm.Designer.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAcwFcAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T10:04:13.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "F:\\Visual Studio Projects\\Med2Monitor\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "F:\\Visual Studio Projects\\Med2Monitor\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAvwHUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T22:57:08.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Med2Monitor",
+              "DocumentMoniker": "F:\\Visual Studio Projects\\Med2Monitor\\Med2Monitor.csproj",
+              "RelativeDocumentMoniker": "Med2Monitor.csproj",
+              "ToolTip": "F:\\Visual Studio Projects\\Med2Monitor\\Med2Monitor.csproj",
+              "RelativeToolTip": "Med2Monitor.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-28T22:32:35.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs [Projekt]",
+              "DocumentMoniker": "F:\\Visual Studio Projects\\Med2Monitor\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "F:\\Visual Studio Projects\\Med2Monitor\\MainForm.cs [Projekt]",
+              "RelativeToolTip": "MainForm.cs [Projekt]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T22:31:45.227Z",
+              "EditorCaption": " [Projekt]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Visual Studio Projects\\Med2Monitor\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "F:\\Visual Studio Projects\\Med2Monitor\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T22:18:45.849Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
